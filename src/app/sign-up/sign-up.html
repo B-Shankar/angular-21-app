@@ -1,0 +1,18 @@
+<p>Property Binding + Interolation works!</p>
+<div>
+  <!-- <button disabled="{{disableBtn}}" (click)="handleClick()">Click Me</button>
+  <button [disabled]="disableBtn" (click)="handleClick()">Click Me</button> -->
+
+  <!-- Use always Property Binding for reading properties, not Interpolation  -->
+  <!-- For displaying the use Interploation -->
+
+  <input placeholder="1" readonly="{{readonlyProp}}" /> <!--- Don't -->
+  <input placeholder="2" [readonly]="readonlyProp" /> <!--- Do -->
+  
+  <button (click)="toggle()">toggle</button>
+
+
+  <img src="{{url}}" url alt="" /> <!--- Don't -->
+  <img [src]="url" url alt="" /> <!--- Do -->
+
+</div>

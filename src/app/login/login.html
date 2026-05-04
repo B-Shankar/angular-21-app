@@ -1,0 +1,16 @@
+<div>
+  <p>login works!</p>
+    <input type="text" placeholder="Input Event" size="medium" (input)="handleEvent($event)"/>
+    <input type="text" placeholder="Change Event" (change)="handleEventName($event.type)" />
+  <br />
+    <button (click)="handleEventName($event.type)">Click</button>
+  <br />
+    <select name="" id="" (change)="handleEventName($event.type)">
+      <option value="">car</option>
+      <option value="">bike</option>
+      <option value="">scooter</option>
+    </select>
+  <br />
+    <input type="text" (blur)="handleEventName($event.type)" />
+    <input type="text" (focus)="handleEventName($event.type)" />
+</div>
